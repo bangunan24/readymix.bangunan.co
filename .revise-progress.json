@@ -129,7 +129,9 @@
     "/jasa-cor-beton-readymix-jayamix-di-jumo-temanggung/",
     "/jasa-cor-beton-readymix-jayamix-di-juwana-pati/",
     "/jasa-cor-beton-readymix-jayamix-di-juwangi-boyolali/",
-    "/jasa-cor-beton-readymix-jayamix-di-kab-bangkalan/"
+    "/jasa-cor-beton-readymix-jayamix-di-kab-bangkalan/",
+    "/jasa-cor-beton-readymix-jayamix-di-jogonalan-klaten/",
+    "/jasa-cor-beton-readymix-jayamix-di-kab-jombang/"
   ],
   "failed": {
     "/jasa-cor-beton-readymix-jayamix-di-adipala-cilacap/": 3,
@@ -250,16 +252,26 @@
     "/jasa-cor-beton-readymix-jayamix-di-jatibarang-brebes/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-jatinom-klaten/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-jatipurno-wonogiri/": 3,
-    "/jasa-cor-beton-readymix-jayamix-di-jatiyoso-karanganyar/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-jatiyoso-karanganyar/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-jenar-sragen/": 1,
     "/jasa-cor-beton-readymix-jayamix-di-jepara-jepara/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-jepon-blora/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-jeruklegi-cilacap/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-jetis-bantul/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-jiken-blora/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-jepon-blora/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-jeruklegi-cilacap/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-jetis-bantul/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-jiken-blora/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-jogonalan-klaten/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-jumantono-karanganyar/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-jumapolo-karanganyar/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-juwiring-klaten/": 1
+    "/jasa-cor-beton-readymix-jayamix-di-jumantono-karanganyar/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-jumapolo-karanganyar/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-juwiring-klaten/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-banyuwangi/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-blitar/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-bojonegoro/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-bondowoso/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-gresik/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-jember/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-kediri/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-lamongan/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-lumajang/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-madiun/": 1
   }
 }
