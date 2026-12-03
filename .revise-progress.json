@@ -144,7 +144,11 @@
     "/jasa-cor-beton-readymix-jayamix-di-kab-pamekasan/",
     "/jasa-cor-beton-readymix-jayamix-di-kab-ponorogo/",
     "/jasa-cor-beton-readymix-jayamix-di-kab-sampang/",
-    "/jasa-cor-beton-readymix-jayamix-di-kab-situbondo/"
+    "/jasa-cor-beton-readymix-jayamix-di-kab-situbondo/",
+    "/jasa-cor-beton-readymix-jayamix-di-kab-pacitan/",
+    "/jasa-cor-beton-readymix-jayamix-di-kab-probolinggo/",
+    "/jasa-cor-beton-readymix-jayamix-di-kab-sidoarjo/",
+    "/jasa-cor-beton-readymix-jayamix-di-kaliangkrik-magelang/"
   ],
   "failed": {
     "/jasa-cor-beton-readymix-jayamix-di-adipala-cilacap/": 3,
@@ -287,12 +291,24 @@
     "/jasa-cor-beton-readymix-jayamix-di-kab-lumajang/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-kab-madiun/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-kab-magetan/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kab-malang/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-kab-nganjuk/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-kab-ngawi/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-malang/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-nganjuk/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-ngawi/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-kab-pacitan/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kab-pasuruan/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-pasuruan/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-kab-probolinggo/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kab-sidoarjo/": 1
+    "/jasa-cor-beton-readymix-jayamix-di-kab-sidoarjo/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-sumenep/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-trenggalek/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-tuban/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kab-tulungagung/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kajen-pekalongan/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kajoran-magelang/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kalasan-sleman/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kalibagor-banyumas/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kalibawang-kulon-progo/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kalibawang-wonosobo/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kalibening-banjarnegara/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kaligesing-purworejo/": 1
   }
 }
