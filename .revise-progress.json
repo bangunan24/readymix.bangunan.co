@@ -163,7 +163,11 @@
     "/jasa-cor-beton-readymix-jayamix-di-kaliwungu-semarang/",
     "/jasa-cor-beton-readymix-jayamix-di-kandangserang-pekalongan/",
     "/jasa-cor-beton-readymix-jayamix-di-karanganom-klaten/",
-    "/jasa-cor-beton-readymix-jayamix-di-kaliori-rembang/"
+    "/jasa-cor-beton-readymix-jayamix-di-kaliori-rembang/",
+    "/jasa-cor-beton-readymix-jayamix-di-kandangan-temanggung/",
+    "/jasa-cor-beton-readymix-jayamix-di-karanganyar-demak/",
+    "/jasa-cor-beton-readymix-jayamix-di-karanganyar-karanganyar/",
+    "/jasa-cor-beton-readymix-jayamix-di-karangdadap-pekalongan/"
   ],
   "failed": {
     "/jasa-cor-beton-readymix-jayamix-di-adipala-cilacap/": 3,
@@ -334,13 +338,21 @@
     "/jasa-cor-beton-readymix-jayamix-di-kaliori-rembang/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-kaliwiro-wonosobo/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-kaliwungu-kendal/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kaloran-temanggung/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-kampung-laut-cilacap/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kaloran-temanggung/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-kampung-laut-cilacap/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-kandangan-temanggung/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-kandeman-batang/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-kangkung-kendal/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kandeman-batang/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-kangkung-kendal/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-karanganyar-demak/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-karanganyar-karanganyar/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-karanganyar-kebumen/": 1
+    "/jasa-cor-beton-readymix-jayamix-di-karanganyar-kebumen/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-karanganyar-pekalongan/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-karanganyar-purbalingga/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-karangawen-demak/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-karangdowo-klaten/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-karanggayam-kebumen/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-karanggede-boyolali/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-karangjambu-purbalingga/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-karangkobar-banjarnegara/": 1
   }
 }
