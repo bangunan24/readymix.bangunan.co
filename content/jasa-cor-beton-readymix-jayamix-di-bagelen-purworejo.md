@@ -1,6 +1,7 @@
 ---
 title: Jasa Cor Beton Readymix & Jayamix Di Bagelen Purworejo
 date: '2026-08-01'
+lastmod: "2026-12-16"
 categories:
   - jayamix
 description: >-
@@ -53,7 +54,7 @@ Yg kedua yg paling sering diterapkan yakni kualitas beton K250 dan K300. K250 da
 
 {{< table-tables table="table2" >}}
 
-Nah untuk campuran Cor Readymix atau ready mix concrete sendiri harus dirancang dengan bagus atau sebaik mungkin. Agar memiliki kemampuan atau daya kerja yg baik atau kekuatan yang sesuai dengan kualitas yang diharapkan. Tdk segera keropos nya, tidak cepat patah, tidak mengelupas, maka adukan campuran atau adukan bahan material bahan material beton ini seharusnya sesuai dengan standar campuran beton skala nasional (SNI). Campuran bahan materialnya yaitu kurang lebih terdiri dari; 10% sampai dengan 15% semen Portland, kemudian 60% sampai dengan 75% Agregat halus dan kasar atau pasir dan split, kemudian ditambah 10% hingga dengan 15% air selebihnya yaitu untuk udara, sebab meskipun adukan benda padat tetap Ia memiliki kandungan udara di dalamnya.
+Nah untuk campuran [Cor Readymix atau ready mix concrete](/jasa-cor-beton-readymix-jayamix-di-bayan-purworejo/) sendiri harus dirancang dengan bagus atau sebaik mungkin. Agar memiliki kemampuan atau daya kerja yg baik atau kekuatan yang sesuai dengan kualitas yang diharapkan. Tdk segera keropos nya, tidak cepat patah, tidak mengelupas, maka adukan campuran atau adukan bahan material bahan material beton ini seharusnya sesuai dengan standar campuran beton skala nasional (SNI). Campuran bahan materialnya yaitu kurang lebih terdiri dari; 10% sampai dengan 15% semen Portland, kemudian 60% sampai dengan 75% Agregat halus dan kasar atau pasir dan split, kemudian ditambah 10% hingga dengan 15% air selebihnya yaitu untuk udara, sebab meskipun adukan benda padat tetap Ia memiliki kandungan udara di dalamnya.
 
 Beton yg berkwalitas tinggi itu diolah atau diproduksi dengan menurunkan rasio air atau semen sebanyak mungkin tanpa mengorbankan kesanggupan kerja beton segar nah biasanya kwalitas beton yg apakah itu adalah lebih sedikit air dengan konsisten mewujudkan kualitas yang lebih tinggi tidak memakai banyak air. Jadi di sini penerapan air Itu merupakan dengan campuran yg ideal tdk berlebihan, banyaknya air yg dipakai juga pakai air yang bersih yang tdk kotor. Sekiranya air yg mengandung lumpur itu pantasnya tdk diterapkan atau air yang mengandung lumut bagusnya tdk diaplikasikan. Air yang diterapkan merupakan air yg bersih tdk mengandung material-material yg akan mencampuri beton sehingga menyebabkan mutu beton menurun.
 

@@ -1,7 +1,7 @@
 ---
 title: Jasa Cor Beton Readymix & Jayamix Di Bulu Temanggung
 date: '2026-08-01'
-lastmod: "2026-11-08"
+lastmod: "2026-12-16"
 categories:
   - jayamix
 description: >-
@@ -53,6 +53,6 @@ Formulasi campuran cor readymix dari bangunan.co dibuat dengan sangat cermat unt
 
 Beton berkualitas tinggi diproduksi dengan meminimalkan rasio air/semen tanpa mengurangi kemampuan kerja beton segar. Semakin sedikit air yang digunakan, semakin tinggi mutu beton yang dihasilkan. bangunan.co memastikan penggunaan air bersih dan bebas kontaminan. Air yang kotor atau mengandung lumut dapat menurunkan kualitas beton secara signifikan.
 
-Mitra Bangunan, untuk kebutuhan cor beton readymix dan jayamix yang terpercaya di Bulu Temanggung, bangunan.co siap menjadi mitra Anda. Kami berkomitmen memberikan solusi beton berkualitas tinggi yang sesuai dengan kebutuhan konstruksi Anda.
+Mitra Bangunan, untuk kebutuhan cor beton readymix dan jayamix yang terpercaya di [Bulu Temanggung](/jasa-cor-beton-readymix-jayamix-di-bejen-temanggung/), bangunan.co siap menjadi mitra Anda. Kami berkomitmen memberikan solusi beton berkualitas tinggi yang sesuai dengan kebutuhan konstruksi Anda.
 
 **Ref by:** [Cor Beton Readymix & Jayamix Bulu Temanggung](https://id.wikipedia.org/wiki/Cor)
