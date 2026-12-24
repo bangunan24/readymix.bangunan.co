@@ -208,7 +208,11 @@
     "/jasa-cor-beton-readymix-jayamix-di-klaten-selatan-klaten/",
     "/jasa-cor-beton-readymix-jayamix-di-klaten-tengah-klaten/",
     "/jasa-cor-beton-readymix-jayamix-di-kledung-temanggung/",
-    "/jasa-cor-beton-readymix-jayamix-di-klego-boyolali/"
+    "/jasa-cor-beton-readymix-jayamix-di-klego-boyolali/",
+    "/jasa-cor-beton-readymix-jayamix-di-kota-madiun/",
+    "/jasa-cor-beton-readymix-jayamix-di-kota-mojokerto/",
+    "/jasa-cor-beton-readymix-jayamix-di-kota-pasuruan/",
+    "/jasa-cor-beton-readymix-jayamix-di-kradenan-grobogan/"
   ],
   "failed": {
     "/jasa-cor-beton-readymix-jayamix-di-adipala-cilacap/": 3,
@@ -438,10 +442,21 @@
     "/jasa-cor-beton-readymix-jayamix-di-klaten-utara-klaten/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-kledung-temanggung/": 2,
     "/jasa-cor-beton-readymix-jayamix-di-klego-boyolali/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-klirong-kebumen/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kokap-kulon-progo/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kota-batu/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kota-blitar/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-kota-kediri/": 1
+    "/jasa-cor-beton-readymix-jayamix-di-klirong-kebumen/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kokap-kulon-progo/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kota-batu/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kota-blitar/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kota-kediri/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kota-kudus-kudus/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kota-malang/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kota-probolinggo/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kota-surabaya/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kotagede/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kradenan-blora/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kragan-rembang/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kramat-tegal/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kranggan-temanggung/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kraton/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-kretek-bantul/": 1
   }
 }
