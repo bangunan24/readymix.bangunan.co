@@ -235,7 +235,9 @@
     "/jasa-cor-beton-readymix-jayamix-di-magelang-utara/",
     "/jasa-cor-beton-readymix-jayamix-di-mandiraja-banjarnegara/",
     "/jasa-cor-beton-readymix-jayamix-di-manisrenggo-klaten/",
-    "/jasa-cor-beton-readymix-jayamix-di-mantrijeron/"
+    "/jasa-cor-beton-readymix-jayamix-di-mantrijeron/",
+    "/jasa-cor-beton-readymix-jayamix-di-manyaran-wonogiri/",
+    "/jasa-cor-beton-readymix-jayamix-di-maos-cilacap/"
   ],
   "failed": {
     "/jasa-cor-beton-readymix-jayamix-di-adipala-cilacap/": 3,
@@ -484,18 +486,21 @@
     "/jasa-cor-beton-readymix-jayamix-di-kunduran-blora/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-kutasari-purbalingga/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-kutoarjo-purworejo/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-kutowinangun-kebumen/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-kuwarasan-kebumen/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-larangan-brebes/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-kutowinangun-kebumen/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-kuwarasan-kebumen/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-larangan-brebes/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-laweyan-kota-surakarta/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-leksono-wonosobo/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-lendah-kulon-progo/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-limbangan-kendal/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-limpung-batang/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-losari-brebes/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-leksono-wonosobo/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-lendah-kulon-progo/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-limbangan-kendal/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-limpung-batang/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-losari-brebes/": 3,
     "/jasa-cor-beton-readymix-jayamix-di-lumbir-banyumas/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-magelang-tengah/": 2,
-    "/jasa-cor-beton-readymix-jayamix-di-majenang-cilacap/": 1,
-    "/jasa-cor-beton-readymix-jayamix-di-manyaran-wonogiri/": 1
+    "/jasa-cor-beton-readymix-jayamix-di-magelang-tengah/": 3,
+    "/jasa-cor-beton-readymix-jayamix-di-majenang-cilacap/": 2,
+    "/jasa-cor-beton-readymix-jayamix-di-manyaran-wonogiri/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-margadana-kota-tegal/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-margasari-tegal/": 1,
+    "/jasa-cor-beton-readymix-jayamix-di-margorejo-pati/": 1
   }
 }
